@@ -94,6 +94,7 @@ The fastest moving category. Almost everything here was published in 2026.
 | [sherotree/seo-agent-skills](https://github.com/sherotree/seo-agent-skills) | Ranked keywords, competitor backlink gaps, keyword-driven landing page copy | Any agent | MIT | 2 | 2026-08-18 |
 | [boshify/ai-seo-agent-skills](https://github.com/boshify/ai-seo-agent-skills) | Self-contained AI SEO instruction sets any agent can fetch | Any agent | MIT | 2 | 2026-06-16 |
 | [Wotaso/seodrafts-agent-skills](https://github.com/Wotaso/seodrafts-agent-skills) | Draft production and publishing setup, official to the SEODrafts project | Any agent | none | 0 | 2026-08-04 |
+| [jeremy665/AI-SEO-Agent](https://github.com/jeremy665/AI-SEO-Agent) | 12 standalone SEO, AI Overview visibility, and publishing skills (`seo-publish` GitHub PR + optional MCP CMS publishing) | Claude Code, Claude.ai, Cursor, Codex | MIT | 0 | 2026-12-06 |
 
 ## Framework and language specific
 
