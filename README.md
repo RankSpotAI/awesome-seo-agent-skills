@@ -114,6 +114,7 @@ Fewer stars, but several are recent and specific. Read the `SKILL.md` before you
 | --- | --- | --- | --- | --- | --- |
 | [aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | Signpost repo. The 16 SEO and GEO skills moved to `aaron-marketing-skills`, the standalone 20-skill set stays here | Claude Code | Apache-2.0 | 265 | 2026-09-04 |
 | [ccforseo/seo-claude-code-skills](https://github.com/ccforseo/seo-claude-code-skills) | Technical audits, keyword clustering, content optimisation, AI visibility | Claude Code | none | 4 | 2026-03-06 |
+| [Qonvert-Marketing-AI/qonvert-marketing-skills](https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills) | Five marketing skills including Google Search Console reporting by page or query, with a sample CSV audit | Agent Skills-compatible assistants | MIT | 1 | 2026-11-24 |
 | [gaguero/seo-agent-skills](https://github.com/gaguero/seo-agent-skills) | Technical audit and content pack written against the Agent Skills open standard | Any agent | MIT | 0 | 2026-05-29 |
 | [anandan-digital-marketer/seo-agent-skills](https://github.com/anandan-digital-marketer/seo-agent-skills) | 29 skills covering technical auditing, LLM visibility, GEO and content | Claude Code | none | 0 | 2026-06-04 |
 
