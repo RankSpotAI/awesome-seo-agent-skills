@@ -84,6 +84,7 @@ The fastest moving category. Almost everything here was published in 2026.
 | [jrr996shujin-png/openclaw-seo-aeo-skills](https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills) | Site health diagnosis plus long-tail question mining from Reddit and Quora | OpenClaw | MIT | 12 | 2026-02-26 |
 | [factive1/claude-code-seo-skill](https://github.com/factive1/claude-code-seo-skill) | SEO and GEO content strategy for ranking and getting cited by AI | Claude Code | none | 10 | 2026-09-10 |
 | [cartoonitunes/inlay-skills](https://github.com/cartoonitunes/inlay-skills) | Website AI readiness: audit, llms.txt, MCP server setup | Any agent | MIT | 1 | 2026-05-07 |
+| [borys-ctrl/opazu-check](https://github.com/borys-ctrl/opazu-check) | 2 skills: check whether AI crawlers can read a site and whether ChatGPT, Gemini, Perplexity, Claude and Grok recommend it (via the opazu CLI), and run AI-search marketing as a weekly measure, fix, re-check loop | Claude Code, Gemini CLI | MIT | 0 | 2026-12-08 |
 | [hmzainjamil/geo-seo-claude](https://github.com/hmzainjamil/geo-seo-claude) | GEO plus technical SEO audit suite | Claude Code | MIT | 0 | 2026-10-02 |
 
 ## Content, keywords and publishing
