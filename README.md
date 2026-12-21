@@ -71,6 +71,7 @@ Broad marketing or SEO suites. These are where most people start, and the star c
 | [Suganthan-Mohanadasan/tech-seo-audit-skill](https://github.com/Suganthan-Mohanadasan/tech-seo-audit-skill) | Technical audits across 10 categories | Claude Code | MIT | 71 | 2026-04-11 |
 | [norahe0304-art/30x-seo](https://github.com/norahe0304-art/30x-seo) | 23 production skills across technical SEO, content optimisation and keyword research | Claude Code | MIT | 60 | 2026-03-14 |
 | [mangollc/claude-seo-skill](https://github.com/mangollc/claude-seo-skill) | Agency-oriented pack: keyword research, technical audits, content, brand SERP monitoring | Claude Code | none | 48 | 2026-11-06 |
+| [AceDataCloud/Skills: Google Search Console](https://github.com/AceDataCloud/Skills/tree/main/skills/google-search-console) | Read-only search performance, sitemaps and URL inspection via Search Console v1 | Claude Code, Codex, Cursor | Apache-2.0 | 18 | 2026-12-20 |
 | [agharsallah/seo-engine-skills](https://github.com/agharsallah/seo-engine-skills) | Issue identification with actionable recommendations | Any agent | none | 4 | 2026-03-08 |
 
 ## GEO, AEO and AI visibility
