@@ -46,6 +46,7 @@ Built by the company whose data the skills use.
 | Repo | What it covers | Works with | Licence | Stars | Updated |
 | --- | --- | --- | --- | --- | --- |
 | [seranking/seo-skills](https://github.com/seranking/seo-skills) | Content briefs, AI search share of voice, audits, backlink gaps, keyword clusters, schema, sitemaps, GEO. Built for the SE Ranking MCP server, but every API call is documented so it can be adapted | Claude Code | MIT | 235 | 2026-11-25 |
+| [spideydata/spideydata-skills](https://github.com/spideydata/spideydata-skills) | 65 skills for web research, technical SEO, social media, ad campaigns and Google Maps, built for use with SpideyData; skills that need live data use the SpideyData MCP server | Any agent | MIT | 0 | 2026-12-18 |
 
 ## Large multi-skill packs
 
