@@ -116,6 +116,7 @@ Fewer stars, but several are recent and specific. Read the `SKILL.md` before you
 | [ccforseo/seo-claude-code-skills](https://github.com/ccforseo/seo-claude-code-skills) | Technical audits, keyword clustering, content optimisation, AI visibility | Claude Code | none | 4 | 2026-03-06 |
 | [gaguero/seo-agent-skills](https://github.com/gaguero/seo-agent-skills) | Technical audit and content pack written against the Agent Skills open standard | Any agent | MIT | 0 | 2026-05-29 |
 | [anandan-digital-marketer/seo-agent-skills](https://github.com/anandan-digital-marketer/seo-agent-skills) | 29 skills covering technical auditing, LLM visibility, GEO and content | Claude Code | none | 0 | 2026-06-04 |
+| [aliarifsoydas/gsc-pap-claude-plugin](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) | 6 skills on your own Search Console, GA4 and Bing data: weekly report, quick wins, traffic drop diagnosis, indexing audit, AI search visibility, organic conversions. Uses the free hosted GSC PAP MCP server | Claude Code, Codex, Cursor, Gemini CLI | MIT | 2 | 2026-12-26 |
 
 ## Installing a skill
 
