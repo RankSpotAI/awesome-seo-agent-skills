@@ -79,6 +79,7 @@ The fastest moving category. Almost everything here was published in 2026.
 
 | Repo | What it covers | Works with | Licence | Stars | Updated |
 | --- | --- | --- | --- | --- | --- |
+| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | Bundled SEO and GEO skills for crawl-based technical audits, JSON-LD validation and AI citation readiness | Orkas | MIT | 5483 | 2026-12-26 |
 | [yaojingang/GEOHub](https://github.com/yaojingang/GEOHub) | Evidence-bounded GEO and SEO skills for AI search, with research-grounded defaults | Any agent | AGPL-3.0 | 176 | 2026-08-31 |
 | [199-biotechnologies/claude-skill-seo-geo-optimizer](https://github.com/199-biotechnologies/claude-skill-seo-geo-optimizer) | Analyses content for both traditional search and AI citation, multi-format reporting | Claude Code | MIT | 56 | 2026-05-24 |
 | [jrr996shujin-png/openclaw-seo-aeo-skills](https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills) | Site health diagnosis plus long-tail question mining from Reddit and Quora | OpenClaw | MIT | 13 | 2026-02-26 |
