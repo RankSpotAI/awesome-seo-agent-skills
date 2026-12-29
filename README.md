@@ -72,6 +72,7 @@ Broad marketing or SEO suites. These are where most people start, and the star c
 | [norahe0304-art/30x-seo](https://github.com/norahe0304-art/30x-seo) | 23 production skills across technical SEO, content optimisation and keyword research | Claude Code | MIT | 60 | 2026-03-14 |
 | [mangollc/claude-seo-skill](https://github.com/mangollc/claude-seo-skill) | Agency-oriented pack: keyword research, technical audits, content, brand SERP monitoring | Claude Code | none | 48 | 2026-12-24 |
 | [agharsallah/seo-engine-skills](https://github.com/agharsallah/seo-engine-skills) | Issue identification with actionable recommendations | Any agent | none | 4 | 2026-03-08 |
+| [anupampathak509-hash/seo-mcp](https://github.com/anupampathak509-hash/seo-mcp) | 1 skill for a site checkup in order: indexing, key pages, on-page fixes, internal links. Uses the free Click Tool Suite MCP server | Claude Code | MIT | 0 | 2026-12-29 |
 
 ## GEO, AEO and AI visibility
 
