@@ -116,6 +116,7 @@ Fewer stars, but several are recent and specific. Read the `SKILL.md` before you
 | [ccforseo/seo-claude-code-skills](https://github.com/ccforseo/seo-claude-code-skills) | Technical audits, keyword clustering, content optimisation, AI visibility | Claude Code | none | 4 | 2026-03-06 |
 | [gaguero/seo-agent-skills](https://github.com/gaguero/seo-agent-skills) | Technical audit and content pack written against the Agent Skills open standard | Any agent | MIT | 0 | 2026-05-29 |
 | [anandan-digital-marketer/seo-agent-skills](https://github.com/anandan-digital-marketer/seo-agent-skills) | 29 skills covering technical auditing, LLM visibility, GEO and content | Claude Code | none | 0 | 2026-06-04 |
+| [sonnet35/rankinpublic-agents](https://github.com/sonnet35/rankinpublic-agents) | Programmatic SaaS & web product directory submission to RankInPublic (DR 55) via keyless JSON API (`POST /api/agent/submit`), supporting instant nofollow and free permanent dofollow via badge or social mention | Claude Code, Cursor, Codex, OpenClaw | MIT | 0 | 2026-12 |
 
 ## Installing a skill
 
