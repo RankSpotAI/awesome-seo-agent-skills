@@ -81,6 +81,7 @@ The fastest moving category. Almost everything here was published in 2026.
 | --- | --- | --- | --- | --- | --- |
 | [yaojingang/GEOHub](https://github.com/yaojingang/GEOHub) | Evidence-bounded GEO and SEO skills for AI search, with research-grounded defaults | Any agent | AGPL-3.0 | 176 | 2026-08-31 |
 | [199-biotechnologies/claude-skill-seo-geo-optimizer](https://github.com/199-biotechnologies/claude-skill-seo-geo-optimizer) | Analyses content for both traditional search and AI citation, multi-format reporting | Claude Code | MIT | 56 | 2026-05-24 |
+| [cooleryu/opengeo](https://github.com/cooleryu/opengeo) | 7 skills for AI search visibility: captures live ChatGPT and Google AI Overviews answers in a local browser without LLM API keys, compares cited rival pages, drafts page and schema fixes, and re-tests | Claude Code, Codex, Antigravity, Cursor | MIT | 26 | 2026-12-29 |
 | [jrr996shujin-png/openclaw-seo-aeo-skills](https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills) | Site health diagnosis plus long-tail question mining from Reddit and Quora | OpenClaw | MIT | 13 | 2026-02-26 |
 | [factive1/claude-code-seo-skill](https://github.com/factive1/claude-code-seo-skill) | SEO and GEO content strategy for ranking and getting cited by AI | Claude Code | none | 10 | 2026-09-10 |
 | [cartoonitunes/inlay-skills](https://github.com/cartoonitunes/inlay-skills) | Website AI readiness: audit, llms.txt, MCP server setup | Any agent | MIT | 1 | 2026-05-07 |
